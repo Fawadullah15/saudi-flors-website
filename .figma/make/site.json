@@ -1,0 +1,10 @@
+{
+  "description": "Connect with local services and businesses in Saudi Arabia effortlessly, enhancing user convenience and accessibility through a streamlined platform.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
